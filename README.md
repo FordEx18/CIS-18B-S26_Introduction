@@ -1,1 +1,6 @@
-# CIS-18B-S26_Introduction
+# Michael Espejel
+
+# John O'Connor
+
+# Section: 32592
+
